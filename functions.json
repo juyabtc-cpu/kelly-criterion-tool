@@ -1,0 +1,18 @@
+{
+  "name": "calculate_kelly_fraction",
+  "description": "根據勝率和賠率計算凱利公式的最優投資比例(f*)",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "win_probability": {
+        "type": "number",
+        "description": "獲勝的機率（0到1之間），例如 0.6 表示 60% 勝率"
+      },
+      "odds": {
+        "type": "number",
+        "description": "盈虧比（淨賠率），贏了能賺回多少倍本金。例如投100賺50，賠率為0.5"
+      }
+    },
+    "required": ["win_probability", "odds"]
+  }
+}
